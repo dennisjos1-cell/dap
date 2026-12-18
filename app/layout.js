@@ -2,8 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "IBS Hyderabad — DAP Portal",
-  description:
-    "Digital Assistantship Program (DAP) coordination portal for event coverage, content verification, Gemini idea studio, performance reviews, and stipend tracking.",
+  description: "Digital Assistantship Program (DAP) — IBS Hyderabad",
 };
 
 export default function RootLayout({ children }) {
